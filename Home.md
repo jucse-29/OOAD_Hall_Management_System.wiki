@@ -1,1 +1,2 @@
-This our OOAD project which is done by samia alam, abdus Salam,Rakibul Haq and Sadman Sakib.
+
+We are Team-849 from CSE at JU, and We do content on Object Oriented Analysis and Design.
